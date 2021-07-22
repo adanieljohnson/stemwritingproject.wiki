@@ -1,4 +1,4 @@
-# Sub-Project 3: Automated Support for Students & Instructors
+# Automated Support for Students & Instructors
 
 **Status**: Pre-Launch
 
