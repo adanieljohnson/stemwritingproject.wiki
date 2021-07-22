@@ -11,9 +11,10 @@ We also have found or built ["front-facing" and "back-end" tools](Subproject5) t
 
 Our [ongoing original research on student writing structure and development](Subproject6) provides insights that help us make further improvements.
 
-The links next to each Element above go to Sub-Project pages which:
+The links next to each Element above go to Sub-Project pages that connect to:
 
-* Summarize each sub-project's goals
-* Connect to our Local Resources (repositories, data sets, documents) and Project Activities (work boards, discussions, collaborations)
-* Link to useful Outside Resources.
+* Summaries of each sub-project's goals
+* Our local resources (repositories, data sets, documents)
+* Current project activities (work boards, discussions, collaborations)
+* Useful outside resources.
 
