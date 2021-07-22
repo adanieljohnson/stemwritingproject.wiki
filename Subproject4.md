@@ -11,10 +11,10 @@ Provides support for Elements 5, 6 of overall SEM.
 ## Local Resources 
 
 * Repositories, data sets, project books and documents, training materials 
-* Repo: Students' Guide to Scientific Writing. 
+* Repo: Writing Assessment
 * Bookdown site. 
 * Supplemental exercises, materials are available in sub-folders
-* Models in the Guide include Toulmin's C-E-R for practical argumentation.
+
 
 ## Sub-Project Activities 
 Project boards, discussions
