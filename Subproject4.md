@@ -1,4 +1,4 @@
-# Bins-Based Assessment and Coaching-Oriented Feedback
+# Bins-Based Scoring & Coaching-Oriented Feedback
 
 **Status**: Pre-Launch
 
