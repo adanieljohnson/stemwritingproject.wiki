@@ -1,5 +1,5 @@
 <p align="center">
-![](https://github.com/adanieljohnson/stemwritingproject/blob/main/SWP_Logo.png)
+  <img width="300" src="https://github.com/adanieljohnson/stemwritingproject/blob/main/SWP_Logo.png">
 </p>
 
 ## Welcome to the STEM Writing Project!
