@@ -1,4 +1,4 @@
-What are the Six Elements that we think are important for teaching scientific writing? 
+**What are the Six Elements that we think are important for teaching scientific writing? **
 
 1\. Consistent expectations. This begins with standardized style and format requirements that students use across multiple courses. It is reinforced by consistent grading and feedback. [Go to Sub-project 1](Subproject1)
 
