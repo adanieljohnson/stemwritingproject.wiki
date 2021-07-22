@@ -1,4 +1,6 @@
-<p align="center">![](https://github.com/adanieljohnson/stemwritingproject/blob/main/SWP_Logo.png)</p>
+<p align="center">
+![](https://github.com/adanieljohnson/stemwritingproject/blob/main/SWP_Logo.png)
+</p>
 
 ## Welcome to the STEM Writing Project!
 Scientific communication helps students learn to state problems and present claims, then summarize evidence and their reasoning to support those claims. Regular scientific writing practice with expert feedback is particularly effective at developing critical and applied thinking process skills. While they are highly transferrable to nearly all STEM careers, many students spend very little time on scientific writing.
