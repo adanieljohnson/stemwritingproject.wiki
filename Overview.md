@@ -14,5 +14,7 @@ The links next to Element above connect to Subproject pages with summaries and a
 * Outside Resources related to that piece of the overall Six Elements Method.
 
 
-We also have found or built ["front-facing" resources and "back-end" tools](Subproject5) that provide logistical support for each of the six elements. Findings from our [ongoing original research on student writing structure and development](Subproject6) provide insights that help us make further improvements.
+We also have found or built ["front-facing" resources and "back-end" tools](Subproject5) that provide logistical support for each of the six elements. 
+
+Findings from our [ongoing original research on student writing structure and development](Subproject6) provide insights that help us make further improvements.
 
