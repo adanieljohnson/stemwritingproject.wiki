@@ -2,5 +2,5 @@ The STEM Writing Project is funded in part by NSF IUSE Program Award #1712423: "
 All contents are the opinion of the project team, and are not endorsed by NSF or other supporting agency.
 
 
-![](https://mirrors.creativecommons.org/presskit/icons/cc.svg?ref=chooser-v1)![](https://mirrors.creativecommons.org/presskit/icons/by.svg?ref=chooser-v1)![](https://mirrors.creativecommons.org/presskit/icons/nc.svg?ref=chooser-v1) ![](https://mirrors.creativecommons.org/presskit/icons/sa.svg?ref=chooser-v1) 
+![](https://mirrors.creativecommons.org/presskit/icons/cc.svg?ref=chooser-v1) ![](https://mirrors.creativecommons.org/presskit/icons/by.svg?ref=chooser-v1) ![](https://mirrors.creativecommons.org/presskit/icons/nc.svg?ref=chooser-v1) ![](https://mirrors.creativecommons.org/presskit/icons/sa.svg?ref=chooser-v1) 
 Except where noted, all content is licensed under a [Creative Commons CC BY-NC-SA 4.0](http://creativecommons.org/licenses/by-nc-sa/4.0/?ref=chooser-v1)
