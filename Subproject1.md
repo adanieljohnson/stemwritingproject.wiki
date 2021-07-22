@@ -1,4 +1,4 @@
-# Sub-Project 1: Biology Lab Writing Guide
+# Biology Lab Writing Guide
 
 **Status**: Pre-Launch
 
