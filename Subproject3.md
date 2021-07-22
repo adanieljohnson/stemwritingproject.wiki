@@ -2,6 +2,7 @@
 
 **Status**: Pre-Launch
 
+## Summary
 One of our goals for SEM is to automate low-level administrative tasks so that instructors spend most of their evaluation time and effort on higher-level writing support. We learned from controlled local studies \[REFs] that students may not be able to accurately judge whether or not scientific writing meets minimum requirements. As a result instructors spend significant energy simply pointing out missing elements. 
 
 One of the goals of this sub-project is to identify or develop standalone automated support tools that can take over some or all of these basic screening tasks. 
