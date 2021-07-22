@@ -4,6 +4,7 @@ What are the Six Elements that we think are important for teaching scientific wr
 
 > [Go to Sub-project 1](Subproject1)
 
+
 2\. Structured training activities for writing instructors, students, and graders. These reinforce consistency in student guidance and feedback. They also improve consistency of grades between instructors; and 
 
 3\. Diagnostic and training exercises that generate actionable data. 
