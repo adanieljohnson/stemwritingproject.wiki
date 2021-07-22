@@ -7,7 +7,7 @@ What are the Six Elements that we use for teaching scientific writing?
 1. Bins-based (vs. points-based) grading. [Go to page.](Subproject5) 
 1. Feedback in the form of scaffolded reflective coaching, not copy-editing. [Go to page.](Subproject6)
 
-We identified or built several "back-end" tools that provide logistical support for each of the six elements. Results from our ongoing original research on student writing structure and development help us continue to improve both the front-facing and back-end materials.
+We identified or built several "front-facing" resources as well as ["back-end" tools](Subproject7) that provide logistical support for each of the six elements. Results from our [ongoing original research on student writing structure and development](Subproject8) help us continue to improve both the front-facing and back-end materials.
 
 The links next to the Six Elements above connect to Subproject pages. Each Subproject page summarizes and links to:
 
