@@ -1,5 +1,5 @@
 
-# Sub-Project 2: Structured Diagnostic and Training Activities
+# Structured Diagnostic and Training Activities
 
 Support for Elements 2, 3.
  for writing instructors, graders, and undergraduates.
