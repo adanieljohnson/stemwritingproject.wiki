@@ -4,7 +4,7 @@ What are the Six Elements that we think are important for teaching scientific wr
 
 > [Go to Sub-project 1](Subproject1)
 
-2\. Structured training activities for writing instructors, students, and graders. These reinforce consistency in student guidance and feedback. They also improve consistency of grades between instructors. 
+2\. Structured training activities for writing instructors, students, and graders. These reinforce consistency in student guidance and feedback. They also improve consistency of grades between instructors; and 
 
 3\. Diagnostic and training exercises that generate actionable data. 
 
@@ -14,19 +14,22 @@ What are the Six Elements that we think are important for teaching scientific wr
 
 > [Go to Sub-project 3](Subproject3)
 
-5\. Bins-based (vs. points-based) grading that emphasized cohesion of the whole document. 
+5\. Bins-based (vs. points-based) grading that emphasized cohesion of the whole document; and 
 
 6\. Feedback in the form of scaffolded reflective coaching, not copy-editing. 
 
 > [Go to Sub-project 4](Subproject4)
 
-We also have found or built "front-facing" and "back-end" tools that provide logistical support for each of the six elements. 
+We also have found or built "front-facing" and "back-end" tools that provide logistical support for one or more of these Six Elements. 
 
 > [Go to Sub-project 5](Subproject5)
 
-Our ongoing original research on student writing structure and development provides insights that help us make further improvements. 
+Ongoing original research on student writing structure and development provides insights that help us make further improvements. 
 
 > [Go to Sub-project 6](Subproject6)
+
+
+***
 
 Each of the Sub-Project pages connect to:
 
