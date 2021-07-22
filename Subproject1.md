@@ -1,19 +1,24 @@
-# Sub-Project 1
+# Sub-Project 1: Biology Lab Writing Guide
 
-Support for Element 1. 
+**Status**: Pre-Launch
 
-GitHub Project: biolab_writing_guide
+The Biology Lab Writing Guide is an introductory handbook and style guide for scientific writing aimed at students in 100-level college biology. The style and format requirements follow general recommendations of the Council of Science Editors. They also have been modified and streamlined so no one sub-disciplinary format is favored. This makes it easier to deploy the same Writing Guide across multiple courses. 
 
-The Biology Lab Writing Guide is a general-purpose introductory guide to scientific writing for students in 100-level college biology. We have standardized the style and format requirements so that one guide can be used across multiple courses. It is written in plain Markdown and published as a web book using the "bookdown" package in R. 
+The Writing Guide is a web-based book written in plain Markdown and published online using the "bookdown" package in R. Teachers can fork the full book and original markup code under terms of a Creative Commons CC-BY-SA-NC license, modify the text to fit local requirements, and host it locally. Alternately, teachers can clone our book diirectly to their own GitHub account and provide their students with links to that copy. Cloning (instead of linking directly to our copy) prevents changes in our version from affecting their students' access. , .
 
-Biology teachers can link directly to the posted book. Alternatively, the full book and original markup code can be cloned or downloaded under a Creative Commons CC-BY-SA-NC license and modified to fit local requirements.
+In the future we hope to collaborate with faculty who wish to develop similar Writing Guides for other STEM disciplines. Contact us if you are interested.
 
-In the future we hope to collaborate with faculty to develop similar Writing Guides fo other STEM disciplines. Contact us if you are interested.
+## Local Resources 
+Repositories, data sets, project books and documents, training materials 
 
-	Repo: Teaching Scientific Writing
-		Bookdown site is a handbook based on our model
-		Supplemental exercises are available in folders
-		Project board for discussion
-		Models:
-			Toulmin's C-E-R
+Repo: Students' Guide to Scientific Writing. 
+Bookdown site. 
+Supplemental exercises, materials are available in sub-folders
+Models in the Guide include Toulmin's C-E-R for practical argumentation.
+
+## Sub-Project Activities 
+Project boards, discussions
+
+## Outside Resources 
+
 
