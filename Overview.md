@@ -7,14 +7,14 @@ What are the Six Elements that we think are important for teaching scientific wr
 1. Bins-based (vs. points-based) grading that emphasized cohesion of the whole document. [Go to Sub-project 4](Subproject4) 
 1. Feedback in the form of scaffolded reflective coaching, not copy-editing. [Go to Sub-project 4](Subproject4)
 
-We also have found or built ["front-facing" and "back-end" tools](Subproject5) that provide logistical support for each of the six elements. 
+We also have found or built "front-facing" and "back-end" tools that provide logistical support for each of the six elements. [Go to Sub-project 5](Subproject5)
 
-Our [ongoing original research on student writing structure and development](Subproject6) provides insights that help us make further improvements.
+Our ongoing original research on student writing structure and development provides insights that help us make further improvements. [Go to Sub-project 6](Subproject6)
 
-The links next to each Element above go to Sub-Project pages that connect to:
+Each of the Sub-Project pages connect to:
 
 * Summaries of each sub-project's goals
 * Our local resources (repositories, data sets, documents)
 * Current project activities (work boards, discussions, collaborations)
-* Useful outside resources.
+* Useful outside resources
 
