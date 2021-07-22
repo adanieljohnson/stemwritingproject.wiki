@@ -1,4 +1,4 @@
-What are the Six Elements that we use for teaching scientific writing? 
+What are the Six Elements that we think are important for teaching scientific writing? 
 
 1. A standardized style and format guide that students use across multiple courses. [Sub-project 1](Subproject1)
 1. Structured training activities for writing instructors, students, and graders. [Sub-project 2](Subproject2)
