@@ -12,7 +12,7 @@ In the future we hope to collaborate with faculty who wish to develop similar Wr
 ## Local Resources 
 Repositories, data sets, project books and documents, training materials 
 
-* Repo: Students' Guide to Scientific Writing. 
+* Repo: Students' Guide to Scientific Writing. Currently private (in build); will open ~ 5/1/22 
 * Bookdown site. 
 * Supplemental exercises, materials are available in sub-folders
 * Models in the Guide include Toulmin's C-E-R for practical argumentation.
