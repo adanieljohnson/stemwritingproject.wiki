@@ -1,23 +1,21 @@
 # Structured Training Activities
 
-**Status**: Pre-Launch
+**Status**: Page in build stage
 
 ## Summary 
-Support for Elements 2, 3.
- for writing instructors, graders, and undergraduates.
+Support for SEM Element 2. How to train writing instructors, graders, and undergraduates.
 
-Contact us if you are interested.
+
+## Project Activities 
+Project boards, discussions
+
 
 ## Local Resources 
 Repositories, data sets, project books and documents, training materials 
 
-* Repo: name. 
-* Bookdown site. 
-* Supplemental exercises, materials are available in sub-folders
+* Repositories (name of repo and link) 
+* Resources, materials (with links)
 
-
-## Sub-Project Activities 
-Project boards, discussions
 
 ## Outside Resources 
 
