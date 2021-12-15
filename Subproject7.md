@@ -1,10 +1,19 @@
-# Sub-Project: Back End Tools
+# Logistical Support Tools
 
-This is a list of all the projects, with links
+**Status**: Pre-Launch
 
+## Summary
+We also have found or built several "front-facing" resources and "back-end" tools that provide logistical support for each of the six elements. 
 
-Support for Element 4.	Automated, form-based pre-submission checks of reports prior to grading; 
+## Local Resources 
+Repositories, data sets, project books and documents, training materials 
 
-	Repo: Building a Shiny-based SAWHET 2.0
-		Central point for lab reports, R scripts
-		
+* Repo: Students' Guide to Scientific Writing. 
+* Bookdown site. 
+* Supplemental exercises, materials are available in sub-folders
+
+## Sub-Project Activities 
+Project boards, discussions
+
+## Outside Resources 
+
