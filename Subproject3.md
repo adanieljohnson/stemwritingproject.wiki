@@ -1,24 +1,20 @@
 # Structured Diagnostic Activities
 
-**Status**: Pre-Launch
+**Status**: Page in build stage
 
 ## Summary 
-Support for Elements 2, 3.
- for writing instructors, graders, and undergraduates.
+Support for SEM Element 3. Specific activities that generate diagnostic data about student abilities that writing instructors used to tailor their approach.
 
-Contact us if you are interested.
+## Project Activities 
+Project boards, discussions
+
 
 ## Local Resources 
 Repositories, data sets, project books and documents, training materials 
 
-* Repo: name. 
-* Bookdown site. 
-* Supplemental exercises, materials are available in sub-folders
+* Repositories (name of repo and link) 
+* Resources, materials (with links)
 
-
-
-## Sub-Project Activities 
-Project boards, discussions
 
 ## Outside Resources 
 
