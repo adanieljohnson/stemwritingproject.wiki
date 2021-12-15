@@ -4,7 +4,7 @@
 
 ## Summary 
 
-Bins-based (vs. points-based) grading; and Feedback in the form of scaffolded reflective coaching.
+Feedback in the form of scaffolded reflective coaching.
 
 Provides support for Elements 5, 6 of overall SEM.
 
