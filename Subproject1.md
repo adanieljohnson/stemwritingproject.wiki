@@ -22,5 +22,5 @@ We are looking for faculty collaborators to develop additional pages. Contact us
 * Six Elements Model for teaching scientific writing. 
     + [Overview](https://github.com/adanieljohnson/stemwritingproject/wiki/Overview)
     + [2021 workshop demonstrating SEM](https://www.ableweb.org/conferences/viable-2021-lab-discussions/)
-    + 2022 publication describing SEM (coming March 2022)
+    + 2022 publication describing SEM (coming March 2022; contact me for preprints)
 
