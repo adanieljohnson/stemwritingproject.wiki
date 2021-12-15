@@ -21,6 +21,6 @@ We are looking for faculty collaborators to develop additional pages. Contact us
 * [ABLE 2022 workshop in Victoria BC](https://github.com/adanieljohnson/ABLE_2022_Workshop). Live workshop training non-coders to use RMarkdown, GitHub, Pandoc, and Bookdown.   
 * Six Elements Model for teaching scientific writing. 
     + [Overview](https://github.com/adanieljohnson/stemwritingproject/wiki/Overview)
-    + [2022 publication describing SEM](link)
-
+    + [2021 workshop demonstrating SEM](https://www.ableweb.org/conferences/viable-2021-lab-discussions/)
+    + 2022 publication describing SEM (coming March 2022)
 
