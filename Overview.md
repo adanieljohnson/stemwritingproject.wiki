@@ -10,7 +10,7 @@
 
 5\. **Bins-based** (vs. points-based) **grading** that emphasized cohesion of the whole document. [Go to Sub-project 4](Subproject4) 
 
-6\. Feedback in the form of **scaffolded reflective coaching**, not copy-editing. [Go to Sub-project 4](Subproject4)
+6\. Feedback mainly in the form of **scaffolded reflective coaching**, not copy-editing. [Go to Sub-project 4](Subproject4)
 
 We have found or built "front-facing" and "back-end" tools that provide logistical support for one or more of these Six Elements. [Go to Sub-project 5](Subproject5). Ongoing original research on student writing structure and development provides insights that help us make further improvements. [Go to Sub-project 6](Subproject6).
 
