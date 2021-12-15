@@ -1,4 +1,4 @@
-# Structured Diagnostic and Training Activities
+# Structured Training Activities
 
 **Status**: Pre-Launch
 
