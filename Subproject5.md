@@ -1,10 +1,10 @@
-# Bins-Based Scoring & Coaching-Oriented Feedback
+# Bins-Based Scoring
 
 **Status**: Pre-Launch
 
 ## Summary 
 
-Bins-based (vs. points-based) grading; and Feedback in the form of scaffolded reflective coaching.
+Bins-based (vs. points-based) grading.
 
 Provides support for Elements 5, 6 of overall SEM.
 
