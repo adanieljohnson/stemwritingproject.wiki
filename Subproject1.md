@@ -1,4 +1,4 @@
-# Biology Lab Writing Guide
+# Biology Writing Resource Guide
 
 **Status**: Pre-Launch
 
@@ -8,7 +8,7 @@ The Biology Writing Resource Guide is our introductory handbook and style guide 
 The Guide itself is written in plain Markdown and published online using the "bookdown" package in R under terms of a Creative Commons CC-BY-SA-NC 4.0 license. Teachers can:
 
 * Link directly to our shared version of the [Guide on GitHub](https://adanieljohnson.github.io/SWP_student_writing_guide/). 
-* Clone the .Rmd and .md files only, edit the text to fit local needs, and use Pandoc to generate HTML, PDF, or MS-Word versions.
+* Clone or download the .Rmd files, edit the text to fit their local needs, and use Pandoc to generate HTML, PDF, or MS-Word versions.
     + [Repository for Guide](https://github.com/adanieljohnson/SWP_student_writing_guide) 
     + [ABLE 2022 Workshop for Non-Coders](https://github.com/adanieljohnson/ABLE_2022_Workshop) 
 * Clone the complete book with bookdown files to their own GitHub account, modify the text to fit local needs, and host it online from their own account.
