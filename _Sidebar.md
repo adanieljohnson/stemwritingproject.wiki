@@ -8,4 +8,3 @@
 > * [5 Bins-Based Scoring](Subproject5)
 > * [6 Coaching Feedback](Subproject6)
 > * [7 Logistical Support](Subproject7)
-> * [8 Ongoing Research](Subproject8)
